@@ -1,0 +1,653 @@
+{
+  "schema": 1,
+  "id": "14-whiteout",
+  "name": "Whiteout",
+  "world": "Glacier Drift",
+  "theme": "glacier",
+  "musicSeed": 123421,
+  "bpm": 102,
+  "width": 17820,
+  "height": 610,
+  "spawn": {
+    "x": 124,
+    "y": 461
+  },
+  "goal": {
+    "x": 17678,
+    "y": 402,
+    "w": 64,
+    "h": 74
+  },
+  "tiles": [
+    {
+      "x": 0,
+      "y": 476,
+      "w": 1092,
+      "h": 144
+    },
+    {
+      "x": 1187,
+      "y": 476,
+      "w": 433,
+      "h": 144
+    },
+    {
+      "x": 1620,
+      "y": 476,
+      "w": 1620,
+      "h": 144
+    },
+    {
+      "x": 3240,
+      "y": 476,
+      "w": 910,
+      "h": 144
+    },
+    {
+      "x": 4266,
+      "y": 476,
+      "w": 594,
+      "h": 144
+    },
+    {
+      "x": 4860,
+      "y": 476,
+      "w": 1620,
+      "h": 144
+    },
+    {
+      "x": 6480,
+      "y": 476,
+      "w": 849,
+      "h": 144
+    },
+    {
+      "x": 7447,
+      "y": 476,
+      "w": 653,
+      "h": 144
+    },
+    {
+      "x": 8100,
+      "y": 476,
+      "w": 1620,
+      "h": 144
+    },
+    {
+      "x": 9720,
+      "y": 476,
+      "w": 910,
+      "h": 144
+    },
+    {
+      "x": 10746,
+      "y": 476,
+      "w": 594,
+      "h": 144
+    },
+    {
+      "x": 11340,
+      "y": 476,
+      "w": 1620,
+      "h": 144
+    },
+    {
+      "x": 12960,
+      "y": 476,
+      "w": 1620,
+      "h": 144
+    },
+    {
+      "x": 14580,
+      "y": 476,
+      "w": 910,
+      "h": 144
+    },
+    {
+      "x": 15606,
+      "y": 476,
+      "w": 594,
+      "h": 144
+    },
+    {
+      "x": 16200,
+      "y": 476,
+      "w": 1090,
+      "h": 144
+    },
+    {
+      "x": 17404,
+      "y": 476,
+      "w": 416,
+      "h": 144
+    },
+    {
+      "x": 16851,
+      "y": 417,
+      "w": 205,
+      "h": 24
+    }
+  ],
+  "objects": [
+    {
+      "type": "spikes",
+      "x": 597,
+      "y": 445,
+      "w": 64,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 1928,
+      "y": 445,
+      "w": 53,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "icicle",
+      "x": 2300,
+      "y": 269,
+      "w": 31,
+      "h": 88,
+      "floor": 476,
+      "period": 370,
+      "phase": 127
+    },
+    {
+      "type": "icicle",
+      "x": 2526,
+      "y": 245,
+      "w": 31,
+      "h": 88,
+      "floor": 476,
+      "period": 370,
+      "phase": 293
+    },
+    {
+      "type": "spikes",
+      "x": 2864,
+      "y": 445,
+      "w": 65,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 3695,
+      "y": 445,
+      "w": 56,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 4580,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 5168,
+      "y": 445,
+      "w": 53,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "icicle",
+      "x": 5540,
+      "y": 245,
+      "w": 31,
+      "h": 88,
+      "floor": 476,
+      "period": 370,
+      "phase": 293
+    },
+    {
+      "type": "icicle",
+      "x": 5766,
+      "y": 293,
+      "w": 31,
+      "h": 88,
+      "floor": 476,
+      "period": 370,
+      "phase": 89
+    },
+    {
+      "type": "spikes",
+      "x": 6104,
+      "y": 445,
+      "w": 65,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 6791,
+      "y": 445,
+      "w": 61,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 7755,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 8408,
+      "y": 445,
+      "w": 53,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "icicle",
+      "x": 8780,
+      "y": 293,
+      "w": 31,
+      "h": 88,
+      "floor": 476,
+      "period": 370,
+      "phase": 89
+    },
+    {
+      "type": "icicle",
+      "x": 9006,
+      "y": 269,
+      "w": 31,
+      "h": 88,
+      "floor": 476,
+      "period": 370,
+      "phase": 255
+    },
+    {
+      "type": "spikes",
+      "x": 9344,
+      "y": 445,
+      "w": 65,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 10175,
+      "y": 445,
+      "w": 56,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 11060,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 11935,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 12333,
+      "y": 445,
+      "w": 55,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 12765,
+      "y": 445,
+      "w": 60,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 13268,
+      "y": 445,
+      "w": 53,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "icicle",
+      "x": 13640,
+      "y": 293,
+      "w": 31,
+      "h": 79,
+      "floor": 476,
+      "period": 370,
+      "phase": 338
+    },
+    {
+      "type": "icicle",
+      "x": 13866,
+      "y": 269,
+      "w": 31,
+      "h": 79,
+      "floor": 476,
+      "period": 370,
+      "phase": 134
+    },
+    {
+      "type": "spikes",
+      "x": 14204,
+      "y": 445,
+      "w": 65,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 15035,
+      "y": 445,
+      "w": 56,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 15920,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 16539,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    }
+  ],
+  "portals": [],
+  "checkpoints": [
+    {
+      "id": "beacon-128",
+      "x": 128,
+      "y": 461
+    },
+    {
+      "id": "beacon-1748",
+      "x": 1748,
+      "y": 461
+    },
+    {
+      "id": "beacon-3368",
+      "x": 3368,
+      "y": 461
+    },
+    {
+      "id": "beacon-4988",
+      "x": 4988,
+      "y": 461
+    },
+    {
+      "id": "beacon-6608",
+      "x": 6608,
+      "y": 461
+    },
+    {
+      "id": "beacon-8228",
+      "x": 8228,
+      "y": 461
+    },
+    {
+      "id": "beacon-9848",
+      "x": 9848,
+      "y": 461
+    },
+    {
+      "id": "beacon-11468",
+      "x": 11468,
+      "y": 461
+    },
+    {
+      "id": "beacon-13088",
+      "x": 13088,
+      "y": 461
+    },
+    {
+      "id": "beacon-14708",
+      "x": 14708,
+      "y": 461
+    },
+    {
+      "id": "beacon-16328",
+      "x": 16328,
+      "y": 461
+    }
+  ],
+  "coins": [
+    {
+      "id": "prism-1",
+      "x": 4774,
+      "y": 448
+    },
+    {
+      "id": "prism-2",
+      "x": 9634,
+      "y": 448
+    },
+    {
+      "id": "prism-3",
+      "x": 14494,
+      "y": 448
+    }
+  ],
+  "signs": [
+    {
+      "x": 230,
+      "label": "Glacier Drift",
+      "desktop": "Walls of ice above, slick shelves below",
+      "touch": "Walls of ice above, slick shelves below"
+    },
+    {
+      "x": 2064,
+      "label": "Falling ice",
+      "desktop": "Watch for the cracked icicle and its shadow",
+      "touch": "Watch for the cracked icicle and its shadow"
+    },
+    {
+      "x": 3434,
+      "label": "Slick ice",
+      "desktop": "Release the direction early when you want to stop",
+      "touch": "Release the direction early when you want to stop"
+    },
+    {
+      "x": 11554,
+      "label": "Mirror lane",
+      "desktop": "Left and right swap between the striped gates",
+      "touch": "The left and right arrows swap inside"
+    }
+  ],
+  "zones": [
+    {
+      "x": 3559,
+      "w": 1040,
+      "grip": 0.38,
+      "kind": "ice"
+    },
+    {
+      "x": 10039,
+      "w": 1040,
+      "grip": 0.38,
+      "kind": "ice"
+    },
+    {
+      "x": 11765,
+      "w": 741,
+      "grip": 0.52,
+      "mirror": true,
+      "kind": "mirror"
+    },
+    {
+      "x": 14899,
+      "w": 1040,
+      "grip": 0.38,
+      "kind": "ice"
+    }
+  ],
+  "route": {
+    "jumps": [
+      {
+        "x": 538,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 1041,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 1870,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 2803,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 3635,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 4095,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 4522,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 5110,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 6043,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 6730,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 7277,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 7697,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 8350,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 9283,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10115,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10575,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 11002,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 11875,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 12276,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 12707,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 13210,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14143,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14975,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 15435,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 15862,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 16480,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 16792,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 17240,
+        "type": "jump",
+        "hold": 23
+      }
+    ]
+  }
+}

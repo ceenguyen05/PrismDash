@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "id": "18-comet-chain",
+  "name": "Comet Chain",
+  "world": "Neon Nebula",
+  "theme": "nebula",
+  "musicSeed": 521811,
+  "bpm": 132,
+  "width": 19464,
+  "height": 610,
+  "gravity": 0.82,
+  "spawn": {
+    "x": 124,
+    "y": 461
+  },
+  "goal": {
+    "x": 19332,
+    "y": 402,
+    "w": 64,
+    "h": 74
+  },
+  "tiles": [
+    {
+      "x": 0,
+      "y": 476,
+      "w": 1046,
+      "h": 144
+    },
+    {
+      "x": 1179,
+      "y": 476,
+      "w": 443,
+      "h": 144
+    },
+    {
+      "x": 1622,
+      "y": 476,
+      "w": 914,
+      "h": 144
+    },
+    {
+      "x": 2693,
+      "y": 476,
+      "w": 551,
+      "h": 144
+    },
+    {
+      "x": 3244,
+      "y": 476,
+      "w": 526,
+      "h": 144
+    },
+    {
+      "x": 4278,
+      "y": 476,
+      "w": 588,
+      "h": 144
+    },
+    {
+      "x": 3473,
+      "y": 157,
+      "w": 1180,
+      "h": 32
+    },
+    {
+      "x": 4866,
+      "y": 476,
+      "w": 496,
+      "h": 144
+    },
+    {
+      "x": 6042,
+      "y": 476,
+      "w": 446,
+      "h": 144
+    },
+    {
+      "x": 5597,
+      "y": 177,
+      "w": 205,
+      "h": 26
+    },
+    {
+      "x": 5754,
+      "y": 392,
+      "w": 171,
+      "h": 26
+    },
+    {
+      "x": 6488,
+      "y": 476,
+      "w": 930,
+      "h": 144
+    },
+    {
+      "x": 7545,
+      "y": 476,
+      "w": 565,
+      "h": 144
+    },
+    {
+      "x": 8110,
+      "y": 476,
+      "w": 914,
+      "h": 144
+    },
+    {
+      "x": 9181,
+      "y": 476,
+      "w": 551,
+      "h": 144
+    },
+    {
+      "x": 9732,
+      "y": 476,
+      "w": 710,
+      "h": 144
+    },
+    {
+      "x": 10742,
+      "y": 476,
+      "w": 612,
+      "h": 144
+    },
+    {
+      "id": "orbit-6",
+      "x": 10505,
+      "y": 420,
+      "w": 168,
+      "h": 25,
+      "motion": {
+        "period": 330,
+        "phase": 330,
+        "range": 9,
+        "xRange": 12,
+        "spin": true
+      }
+    },
+    {
+      "x": 11354,
+      "y": 476,
+      "w": 710,
+      "h": 144
+    },
+    {
+      "x": 12364,
+      "y": 476,
+      "w": 612,
+      "h": 144
+    },
+    {
+      "id": "orbit-7",
+      "x": 12127,
+      "y": 420,
+      "w": 168,
+      "h": 25,
+      "motion": {
+        "period": 330,
+        "phase": 385,
+        "range": 9,
+        "xRange": 12,
+        "spin": true
+      }
+    },
+    {
+      "x": 12976,
+      "y": 476,
+      "w": 526,
+      "h": 144
+    },
+    {
+      "x": 14010,
+      "y": 476,
+      "w": 588,
+      "h": 144
+    },
+    {
+      "x": 13205,
+      "y": 157,
+      "w": 1180,
+      "h": 32
+    },
+    {
+      "x": 14598,
+      "y": 476,
+      "w": 930,
+      "h": 144
+    },
+    {
+      "x": 15655,
+      "y": 476,
+      "w": 565,
+      "h": 144
+    },
+    {
+      "x": 16220,
+      "y": 476,
+      "w": 1140,
+      "h": 144
+    },
+    {
+      "x": 17493,
+      "y": 476,
+      "w": 349,
+      "h": 144
+    },
+    {
+      "x": 16909,
+      "y": 408,
+      "w": 210,
+      "h": 24
+    },
+    {
+      "x": 17842,
+      "y": 476,
+      "w": 710,
+      "h": 144
+    },
+    {
+      "x": 18852,
+      "y": 476,
+      "w": 612,
+      "h": 144
+    },
+    {
+      "id": "orbit-11",
+      "x": 18615,
+      "y": 420,
+      "w": 168,
+      "h": 25,
+      "phase": {
+        "period": 460,
+        "offset": 144
+      }
+    }
+  ],
+  "objects": [
+    {
+      "type": "spikes",
+      "x": 594,
+      "y": 445,
+      "w": 65,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 2097,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 3012,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 6880,
+      "y": 445,
+      "w": 60,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 7755,
+      "y": 445,
+      "w": 57,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 8585,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 9500,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 10058,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 11073,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 11680,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 12695,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 14990,
+      "y": 445,
+      "w": 60,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 15865,
+      "y": 445,
+      "w": 57,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 16550,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 18168,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 19183,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    }
+  ],
+  "portals": [
+    {
+      "x": 3554,
+      "y": 409,
+      "mode": "cube",
+      "gravity": -1,
+      "kind": "gravity"
+    },
+    {
+      "x": 4459,
+      "y": 221,
+      "mode": "cube",
+      "gravity": 1,
+      "kind": "restore"
+    },
+    {
+      "x": 5156,
+      "y": 409,
+      "mode": "ship"
+    },
+    {
+      "x": 6226,
+      "y": 405,
+      "mode": "cube"
+    },
+    {
+      "x": 13286,
+      "y": 409,
+      "mode": "cube",
+      "gravity": -1,
+      "kind": "gravity"
+    },
+    {
+      "x": 14191,
+      "y": 221,
+      "mode": "cube",
+      "gravity": 1,
+      "kind": "restore"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "beacon-128",
+      "x": 128,
+      "y": 461
+    },
+    {
+      "id": "beacon-1750",
+      "x": 1750,
+      "y": 461
+    },
+    {
+      "id": "beacon-3372",
+      "x": 3372,
+      "y": 461
+    },
+    {
+      "id": "beacon-4994",
+      "x": 4994,
+      "y": 461
+    },
+    {
+      "id": "beacon-6616",
+      "x": 6616,
+      "y": 461
+    },
+    {
+      "id": "beacon-8238",
+      "x": 8238,
+      "y": 461
+    },
+    {
+      "id": "beacon-9860",
+      "x": 9860,
+      "y": 461
+    },
+    {
+      "id": "beacon-10336",
+      "x": 10336,
+      "y": 461
+    },
+    {
+      "id": "beacon-11482",
+      "x": 11482,
+      "y": 461
+    },
+    {
+      "id": "beacon-11958",
+      "x": 11958,
+      "y": 461
+    },
+    {
+      "id": "beacon-13104",
+      "x": 13104,
+      "y": 461
+    },
+    {
+      "id": "beacon-14726",
+      "x": 14726,
+      "y": 461
+    },
+    {
+      "id": "beacon-16348",
+      "x": 16348,
+      "y": 461
+    },
+    {
+      "id": "beacon-17970",
+      "x": 17970,
+      "y": 461
+    },
+    {
+      "id": "beacon-18446",
+      "x": 18446,
+      "y": 461
+    }
+  ],
+  "coins": [
+    {
+      "id": "prism-1",
+      "x": 4115,
+      "y": 204
+    },
+    {
+      "id": "prism-2",
+      "x": 9630,
+      "y": 449
+    },
+    {
+      "id": "prism-3",
+      "x": 13847,
+      "y": 204
+    }
+  ],
+  "signs": [
+    {
+      "x": 230,
+      "label": "Neon Nebula",
+      "desktop": "Low gravity makes each jump last longer",
+      "touch": "Low gravity makes each jump last longer"
+    },
+    {
+      "x": 1827,
+      "label": "Speed lane",
+      "desktop": "The chevrons mark faster ground",
+      "touch": "The chevrons mark faster ground"
+    },
+    {
+      "x": 5024,
+      "label": "Flight lane",
+      "desktop": "Hold the action to rise above the satellites",
+      "touch": "Hold ↑ to rise above the satellites"
+    },
+    {
+      "x": 10213,
+      "label": "Orbital bridge",
+      "desktop": "Jump between the turning guide rings",
+      "touch": "Jump between the turning guide rings"
+    },
+    {
+      "x": 18323,
+      "label": "Phase bridge",
+      "desktop": "A pink frame warns before the bridge disappears",
+      "touch": "A pink frame warns before the bridge disappears"
+    }
+  ],
+  "zones": [
+    {
+      "x": 1987,
+      "w": 730,
+      "speed": 1.23,
+      "kind": "speed"
+    },
+    {
+      "x": 8475,
+      "w": 730,
+      "speed": 1.23,
+      "kind": "speed"
+    }
+  ],
+  "route": {
+    "jumps": [
+      {
+        "x": 535,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 993,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 2023,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 2483,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 2952,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 6821,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 7365,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 7695,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 8511,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 8971,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 9440,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10000,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10383,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 10598,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 11013,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 11622,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 12005,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 12220,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 12635,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14931,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 15475,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 15805,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 16488,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 16848,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 17307,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 18110,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 18493,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 18708,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 19123,
+        "type": "jump",
+        "hold": 23
+      }
+    ]
+  }
+}

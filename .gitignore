@@ -1,0 +1,16 @@
+# Local tooling and dependencies
+node_modules/
+.vercel/
+.opengame/
+.env
+.env.*
+!.env.example
+
+# Internal playtest screenshots and reports (kept locally, not published)
+qa/
+
+# Local logs and operating system files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

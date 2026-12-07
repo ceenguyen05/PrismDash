@@ -1,0 +1,600 @@
+{
+  "schema": 1,
+  "id": "05-cinder-walk",
+  "name": "Cinder Walk",
+  "world": "Molten Core",
+  "theme": "molten",
+  "musicSeed": 170514,
+  "bpm": 140,
+  "width": 17952,
+  "height": 610,
+  "spawn": {
+    "x": 124,
+    "y": 461
+  },
+  "goal": {
+    "x": 17818,
+    "y": 402,
+    "w": 64,
+    "h": 74
+  },
+  "tiles": [
+    {
+      "x": 0,
+      "y": 476,
+      "w": 965,
+      "h": 144
+    },
+    {
+      "x": 1061,
+      "y": 476,
+      "w": 571,
+      "h": 144
+    },
+    {
+      "x": 1632,
+      "y": 476,
+      "w": 954,
+      "h": 144
+    },
+    {
+      "x": 2689,
+      "y": 476,
+      "w": 575,
+      "h": 144
+    },
+    {
+      "x": 3264,
+      "y": 476,
+      "w": 954,
+      "h": 144
+    },
+    {
+      "x": 4321,
+      "y": 476,
+      "w": 575,
+      "h": 144
+    },
+    {
+      "x": 4896,
+      "y": 476,
+      "w": 700,
+      "h": 144
+    },
+    {
+      "id": "crumble-3",
+      "x": 5673,
+      "y": 438,
+      "w": 126,
+      "h": 30,
+      "delay": 66
+    },
+    {
+      "x": 5873,
+      "y": 476,
+      "w": 655,
+      "h": 144
+    },
+    {
+      "x": 6528,
+      "y": 476,
+      "w": 1632,
+      "h": 144
+    },
+    {
+      "x": 7658,
+      "y": 415,
+      "w": 194,
+      "h": 25
+    },
+    {
+      "x": 8160,
+      "y": 476,
+      "w": 1130,
+      "h": 144
+    },
+    {
+      "x": 9398,
+      "y": 476,
+      "w": 394,
+      "h": 144
+    },
+    {
+      "x": 8848,
+      "y": 408,
+      "w": 246,
+      "h": 26
+    },
+    {
+      "x": 9792,
+      "y": 476,
+      "w": 954,
+      "h": 144
+    },
+    {
+      "x": 10849,
+      "y": 476,
+      "w": 575,
+      "h": 144
+    },
+    {
+      "x": 11424,
+      "y": 476,
+      "w": 625,
+      "h": 144
+    },
+    {
+      "x": 12184,
+      "y": 476,
+      "w": 872,
+      "h": 144
+    },
+    {
+      "x": 13056,
+      "y": 476,
+      "w": 1632,
+      "h": 144
+    },
+    {
+      "x": 14688,
+      "y": 476,
+      "w": 700,
+      "h": 144
+    },
+    {
+      "id": "crumble-9",
+      "x": 15465,
+      "y": 438,
+      "w": 126,
+      "h": 30,
+      "delay": 66
+    },
+    {
+      "x": 15665,
+      "y": 476,
+      "w": 655,
+      "h": 144
+    },
+    {
+      "x": 16320,
+      "y": 476,
+      "w": 954,
+      "h": 144
+    },
+    {
+      "x": 17377,
+      "y": 476,
+      "w": 575,
+      "h": 144
+    }
+  ],
+  "objects": [
+    {
+      "type": "spikes",
+      "x": 606,
+      "y": 445,
+      "w": 62,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 1980,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 2982,
+      "y": 445,
+      "w": 54,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 3612,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 4614,
+      "y": 445,
+      "w": 54,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 5192,
+      "y": 445,
+      "w": 55,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 6888,
+      "y": 445,
+      "w": 90,
+      "h": 31,
+      "count": 3
+    },
+    {
+      "type": "spikes",
+      "x": 7428,
+      "y": 445,
+      "w": 60,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 8610,
+      "y": 445,
+      "w": 75,
+      "h": 31,
+      "count": 3
+    },
+    {
+      "type": "spikes",
+      "x": 10140,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 11142,
+      "y": 445,
+      "w": 54,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "pad",
+      "id": "launch-7",
+      "x": 11974,
+      "y": 464,
+      "w": 49,
+      "h": 12,
+      "color": "yellow"
+    },
+    {
+      "type": "spikes",
+      "x": 11747,
+      "y": 445,
+      "w": 65,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 12672,
+      "y": 445,
+      "w": 71,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "geyser",
+      "x": 13646,
+      "y": 476,
+      "w": 28,
+      "h": 66,
+      "period": 330,
+      "phase": 97
+    },
+    {
+      "type": "spikes",
+      "x": 14066,
+      "y": 445,
+      "w": 66,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 14436,
+      "y": 445,
+      "w": 60,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 14984,
+      "y": 445,
+      "w": 55,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 16668,
+      "y": 445,
+      "w": 59,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 17670,
+      "y": 445,
+      "w": 54,
+      "h": 31,
+      "count": 2
+    }
+  ],
+  "portals": [],
+  "checkpoints": [
+    {
+      "id": "beacon-128",
+      "x": 128,
+      "y": 461
+    },
+    {
+      "id": "beacon-1760",
+      "x": 1760,
+      "y": 461
+    },
+    {
+      "id": "beacon-3392",
+      "x": 3392,
+      "y": 461
+    },
+    {
+      "id": "beacon-5024",
+      "x": 5024,
+      "y": 461
+    },
+    {
+      "id": "beacon-6656",
+      "x": 6656,
+      "y": 461
+    },
+    {
+      "id": "beacon-8288",
+      "x": 8288,
+      "y": 461
+    },
+    {
+      "id": "beacon-9920",
+      "x": 9920,
+      "y": 461
+    },
+    {
+      "id": "beacon-11552",
+      "x": 11552,
+      "y": 461
+    },
+    {
+      "id": "beacon-13184",
+      "x": 13184,
+      "y": 461
+    },
+    {
+      "id": "beacon-14816",
+      "x": 14816,
+      "y": 461
+    },
+    {
+      "id": "beacon-16448",
+      "x": 16448,
+      "y": 461
+    }
+  ],
+  "coins": [
+    {
+      "id": "prism-1",
+      "x": 4784,
+      "y": 451
+    },
+    {
+      "id": "prism-2",
+      "x": 9680,
+      "y": 451
+    },
+    {
+      "id": "prism-3",
+      "x": 14576,
+      "y": 451
+    }
+  ],
+  "signs": [
+    {
+      "x": 227,
+      "label": "Molten Core",
+      "desktop": "Jump the basalt teeth and lava gaps",
+      "touch": "Jump the basalt teeth and lava gaps"
+    },
+    {
+      "x": 1855,
+      "label": "Lava shelf",
+      "desktop": "Hold Jump to clear the glowing gap",
+      "touch": "Hold ↑ to clear the glowing gap"
+    },
+    {
+      "x": 5331,
+      "label": "Cracking basalt",
+      "desktop": "Jump again from the shelf before it falls",
+      "touch": "Jump again from the shelf before it falls"
+    },
+    {
+      "x": 13300,
+      "label": "Steam and fire",
+      "desktop": "The vent glows before it erupts",
+      "touch": "The vent glows before it erupts"
+    }
+  ],
+  "lava": {
+    "y": 557,
+    "rise": 48,
+    "period": 1450
+  },
+  "route": {
+    "jumps": [
+      {
+        "x": 548,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 917,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 1922,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 2538,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 2924,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 3554,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 4170,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 4556,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 5134,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 5561,
+        "type": "jump",
+        "hold": 20
+      },
+      {
+        "x": 5739,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 6829,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 7370,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 7599,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 8552,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 8788,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 9239,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10082,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10698,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 11084,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 11687,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 12613,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 13556,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 14007,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14377,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14926,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 15353,
+        "type": "jump",
+        "hold": 20
+      },
+      {
+        "x": 15531,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 16610,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 17226,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 17612,
+        "type": "jump",
+        "hold": 23
+      }
+    ]
+  }
+}

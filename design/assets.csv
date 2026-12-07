@@ -1,0 +1,17 @@
+asset_group,source,runtime_use,milestone
+player_cube,Procedural Phaser Graphics and baked textures,Playable square and live skin preview,M1
+terrain_and_spikes,Procedural Phaser Graphics and baked textures,Platforms and readable danger,M1
+prism_coins_and_goal,Procedural Phaser Graphics and tweens,Level collectibles and exit,M1
+prism_plains_layers,Procedural Phaser Graphics and particles,Meadow scenery and ambience,M1
+world_map,Procedural shapes and interface styling,Five regions and level nodes,M2
+pads_and_orbs,Procedural Phaser Graphics and particles,Jump and aerial movement cues,M2
+faces_and_trails,Procedural Phaser Graphics and pooled particles,Ten faces and four trail choices,M3
+world_music,Seeded Web Audio lookahead sequencer,Five themes with level variations,M3
+gameplay_and_ui_sfx,Web Audio oscillators and filtered noise,Movement hazards rewards and UI,M3
+vehicles_portals_and_dynamic_hazards,Procedural Phaser Graphics and baked textures,Ship Ball hazards and transforms,M4
+world_layers,Procedural Phaser Graphics and pooled particles,Lava sky glacier and space scenery,M4
+favicon,Original SVG,Site tab icon,M5
+cover,OpenGame gameplay capture,Open Graph and Twitter preview,M5
+trailer,OpenGame gameplay recording,Standalone delivery artifact,M5
+title_music,DJVI Back on Track under CC BY-NC-SA 3.0,Local title and map background music with attribution,M2
+world_atlas_art,Procedural CSS shapes and terrain illustrations,Five browsable world regions,M2

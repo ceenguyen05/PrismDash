@@ -1,0 +1,177 @@
+
+:root{
+  color-scheme:dark;
+  font-family:"Trebuchet MS",Arial,sans-serif;
+  font-weight:500;
+  color:#f6f5ff;
+  background:#121631;
+  --ink:#171834;
+  --pale:#e8e5f7;
+  --mint:#b6ffe3;
+  --lavender:#c3a9ff;
+  --surface:#191c3d;
+  --touch-size:58px;
+  --touch-opacity:.85;
+  --gap:clamp(12px,2.2vw,30px);
+  --top:max(var(--gap),env(safe-area-inset-top));
+  --right:max(var(--gap),env(safe-area-inset-right));
+  --bottom:max(var(--gap),env(safe-area-inset-bottom));
+  --left:max(var(--gap),env(safe-area-inset-left));
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none}
+body{user-select:none;-webkit-user-select:none}
+button,select,input{font:inherit}
+button{cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.68;cursor:wait}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d6fff1;outline-offset:4px}
+#game,#surface{position:absolute;inset:0;overflow:hidden}
+#game{height:100dvh;background:linear-gradient(155deg,#161b42,#403b72 58%,#08283e)}
+#surface canvas{display:block;touch-action:none;user-select:none;-webkit-user-select:none}
+.overlay{position:absolute;inset:0;z-index:4}
+.welcome{display:flex;align-items:center;padding:var(--top) var(--right) var(--bottom) max(var(--left),8vw);background:linear-gradient(90deg,#11152eed 0%,#171732db 29%,#171a3e55 54%,#1c1b4212 78%),linear-gradient(0deg,#12142f85,transparent 38%)}
+.welcome-content{width:min(615px,100%);padding:12px 0 22px}
+.world-label{display:inline-flex;align-items:center;gap:11px;font-size:clamp(.78rem,1.25vw,.99rem);font-weight:800;color:#d4edf4;letter-spacing:.16em;text-transform:uppercase}
+.mark{display:inline-block;flex:none;width:17px;height:17px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:conic-gradient(from -45deg,#effff9,#a3ffe1,#5dcbdb,#cba9ff,#effff9)}
+.welcome h1{margin:.19em 0 .25em;font-family:"Arial Black","Trebuchet MS",sans-serif;font-weight:900;font-size:clamp(3.8rem,9.3vw,9.25rem);letter-spacing:-.085em;line-height:.79}
+.welcome h1 span{display:block;width:max-content;max-width:100%;padding-right:.11em}
+.welcome h1 span:first-child{color:#f5f4ff;text-shadow:.035em .055em #48467c}
+.welcome h1 span:last-child{background:linear-gradient(105deg,#b4ffdf 4%,#a1e9f5 48%,#c3acff 87%);background-clip:text;-webkit-background-clip:text;color:transparent;filter:drop-shadow(.034em .052em 0 #39356c)}
+.menu-actions{display:flex;gap:10px;flex-wrap:wrap}
+.primary,.secondary,.tertiary{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 23px;border-radius:15px;border:1px solid transparent;font-weight:800;line-height:1.16;text-align:center}
+.primary{color:var(--ink);background:#b6ffe3;box-shadow:0 5px 0 #67bcae}
+.primary:hover:not(:disabled){background:#dbfff1}
+.primary:active:not(:disabled){transform:translateY(3px);box-shadow:0 2px 0 #67bcae}
+.secondary{color:#eeedff;background:#292a4e;border-color:#666391}
+.secondary:hover,.icon-button:hover{background:#393863}
+.tertiary{color:#ded9f4;background:transparent}
+.tertiary:hover{background:#343356}
+.desktop-hint,.touch-hint{margin:1.55rem 0 0;color:#e5e1f3;font-size:.91rem}
+.desktop-hint span{margin:0 .4em}
+kbd{display:inline-block;min-width:1.55em;padding:.22em .37em;background:#272949;border:1px solid #76719e;border-radius:.4em;color:#f6f5ff;font:700 .84em "Trebuchet MS",sans-serif;text-align:center}
+.touch-hint,#game[data-input="touch"] .desktop-hint{display:none}
+#game[data-input="touch"] .touch-hint{display:block}
+#boot-error{max-width:32ch;color:#ffd5ce}
+#game:not([data-motion="reduced"]) .welcome h1 span{animation:title-settle 650ms ease-out both}
+#game:not([data-motion="reduced"]) .welcome h1 span:nth-child(2){animation-delay:90ms}
+@keyframes title-settle{from{transform:translateY(.1em);opacity:.58}to{transform:translateY(0);opacity:1}}
+.version{position:absolute;right:var(--right);bottom:var(--bottom);margin:0;padding:5px 11px;border:1px solid #8d89b85c;border-radius:999px;background:#151834a6;color:#cfd0ee;font:700 .78rem/1 "Trebuchet MS",Arial,sans-serif;letter-spacing:.08em;pointer-events:none}
+.hud{position:absolute;z-index:2;top:var(--top);left:var(--left);right:var(--right);display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,38%) minmax(0,1fr);align-items:center;gap:12px;pointer-events:none}
+.hud-place,.hud-controls,.hud-progress{display:flex;align-items:center}
+.hud-place{gap:10px;min-width:0}
+.hud-place>div{min-width:0}
+.hud-place strong,.hud-place div span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 2px 3px #101535;font-size:.93rem}
+.hud-place div span{font-size:.73rem;color:#e8e8ff;margin-top:3px;letter-spacing:.02em}
+.hud-place .mark{width:25px;height:25px;filter:drop-shadow(0 2px 3px #141636)}
+.hud-controls{justify-content:flex-end;gap:10px}
+.hud-progress{gap:8px;color:#fff;font-weight:800;font-size:.85rem;text-shadow:0 2px 2px #13112d}
+.progress-track{flex:1;height:10px;overflow:hidden;border:1px solid #ada9d584;background:#1a1b3cc7;border-radius:5rem}
+#progress-fill{display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#b9ffe3,#64d9e8,#b5a4ff)}
+#percent{min-width:2.4em;text-align:right}
+.coin-counter{display:flex;align-items:center;gap:6px;white-space:nowrap;color:#fff3bc;font-size:.83rem;font-weight:800;text-shadow:0 2px 4px #111731}
+.coin-counter i{width:13px;height:13px;display:inline-block;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:linear-gradient(140deg,#fff6cb 15%,#ffcf6d 53%,#dd639b 54%,#bc76ed)}
+.icon-button{display:grid;place-content:center;width:48px;height:48px;border:1px solid #8784b3;background:#232442;color:#fff;border-radius:15px;pointer-events:auto}
+.pause-icon{width:15px;height:17px;border-left:5px solid;border-right:5px solid;border-radius:2px}
+.touch{position:absolute;z-index:3;inset:auto var(--right) var(--bottom) var(--left);display:flex;justify-content:space-between;align-items:flex-end;pointer-events:none}
+.touch[data-hand="left"]{flex-direction:row-reverse}
+.steer{display:flex;gap:11px}
+.touch button{pointer-events:auto;touch-action:none;min-height:var(--touch-size);min-width:var(--touch-size);border:1px solid #a9b9df;background:rgb(31 36 73 / var(--touch-opacity));color:#fff;border-radius:18px;padding:0;font-weight:900;font-size:1.5rem;text-shadow:0 1px 3px #100f26}
+/* Up arrow matches the steering arrows; mint marks it as the action button. */
+.touch .touch-jump{background:rgb(17 78 78 / var(--touch-opacity));border-color:#8ef4d7}
+.touch button[aria-pressed="true"]{background:#5d5b91;border-color:#fff}
+.modal-overlay{display:grid;place-items:center;padding:var(--top) var(--right) var(--bottom) var(--left);background:#121630a8}
+.card{display:grid;gap:11px;width:min(100%,376px);max-height:100%;overflow:auto;overscroll-behavior:contain;padding:clamp(16px,3vw,29px);border:1px solid #8581b9;border-radius:24px;background:linear-gradient(150deg,#292747,#181c39);box-shadow:0 20px 60px #10132688;text-align:center}
+.card h2{margin:0 0 8px;font-size:clamp(1.75rem,3.6vw,2.5rem);letter-spacing:-.055em;font-weight:900}
+.card p{margin:0 0 11px;color:#f2e9ff;line-height:1.5;text-wrap:pretty}
+.card .primary,.card .secondary,.card .tertiary{width:100%}
+.rotate-card{gap:15px}
+.rotate-icon{justify-self:center;color:#b6ffe3;font-size:3.8rem;line-height:1.05}
+.settings-card{text-align:left}
+.settings-card label{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;color:#f7f2ff}
+.settings-card input[type="checkbox"]{flex:none;appearance:none;width:48px;height:48px;margin:0;background:radial-gradient(circle closest-side,#242945 59%,#aaa5cf 62% 70%,transparent 73%) center/27px 27px no-repeat;cursor:pointer}
+.settings-card input[type="checkbox"]:checked{background:radial-gradient(circle closest-side,#b5ffe3 63%,#b5ffe3 70%,transparent 73%) center/27px 27px no-repeat}
+.settings-card input[type="range"]{width:min(45%,132px);min-height:48px;accent-color:#b6ffe3}
+.settings-card select{min-height:48px;min-width:87px;border:1px solid #8f8bb8;background:#252744;color:#fff;border-radius:10px;padding:6px 10px}
+.settings-groups{display:grid;gap:14px}
+.settings-group{display:grid;gap:2px;min-width:0;margin:0;padding:0;border:0}
+.settings-group legend{padding:0;margin-bottom:2px;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#b6ffe3}
+.settings-group .secondary{margin-top:6px}
+.settings-group .audio-credit{margin:4px 0 0}
+/* Touch settings only matter once the player is using touch controls. */
+#game[data-input="desktop"] .settings-touch{display:none}
+/* Keep Back in view when the card has to scroll; the offset shadow covers the strip below it so scrolled rows never show through. */
+.settings-done{position:sticky;bottom:0;margin-top:4px;box-shadow:0 34px 0 #191c3a}
+/* Wide but short screens (laptops, landscape phones): place the groups side by side. */
+@media(min-width:600px) and (max-height:820px){
+  .settings-card{width:min(100%,740px)}
+  .settings-groups{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"display audio" "touch audio";column-gap:34px;align-items:start}
+  .settings-display{grid-area:display}
+  .settings-audio{grid-area:audio}
+  .settings-touch{grid-area:touch}
+}
+/* Landscape phones with touch controls: three columns so every setting and Back fit without scrolling. */
+@media(min-width:640px) and (max-height:480px) and (orientation:landscape){
+  #game[data-input="touch"] .settings-card{width:min(100%,880px);padding:14px 22px}
+  #game[data-input="touch"] .settings-groups{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"display audio touch";column-gap:22px}
+  #game[data-input="touch"] .settings-card{gap:6px}
+  #game[data-input="touch"] .settings-card h2{font-size:1.5rem}
+  #game[data-input="touch"] .settings-card label{min-height:44px}
+  #game[data-input="touch"] .settings-card input[type="checkbox"]{width:44px;height:44px}
+  #game[data-input="touch"] .settings-card input[type="range"],#game[data-input="touch"] .settings-card select{min-height:44px}
+  #game[data-input="touch"] .settings-group .secondary{min-height:44px;padding-block:8px}
+  #game[data-input="touch"] .settings-group legend{margin-bottom:0}
+  #game[data-input="touch"] .settings-card label{font-size:.92rem}
+  /* The full music credit and license link stay on the Credits screen. */
+  #game[data-input="touch"] .settings-group .audio-credit{display:none}
+}
+.credits-card{width:min(100%,430px)}
+.credits-card .finish-gem{width:44px;height:44px;margin:2px 0 0}
+.credits-card p{margin:0;text-wrap:balance}
+.credits-card strong{color:#b6ffe3}
+.credits-card a{color:#b6ffe3;white-space:nowrap}
+.credits-card .credits-fine{font-size:.8rem;color:#c9c4e2;line-height:1.45}
+.credits-card .primary{margin-top:6px;position:sticky;bottom:0;box-shadow:0 34px 0 #191c3a}
+/* Landscape phones (touch only, so desktop windows keep the desktop card): widen the card so each credit fits on one line, and drop the gem. */
+@media(max-height:480px) and (orientation:landscape){
+  #game[data-input="touch"] .credits-card{width:min(100%,640px);gap:7px}
+  #game[data-input="touch"] .credits-card .finish-gem{display:none}
+  #game[data-input="touch"] .credits-card p{line-height:1.35}
+}
+.finish-gem{justify-self:center;width:58px;height:58px;margin:6px 0;background:conic-gradient(from -45deg,#fff2c2,#ffc482,#ed8cbc,#b0a1ff,#fff2c2);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.finish-stats{display:flex;justify-content:space-around;gap:10px;margin:0 0 12px}
+.finish-stats dt{font-size:.79rem;color:#e0d6fa}
+.finish-stats dd{font-size:1.27rem;font-weight:900;margin:5px 0 0}
+@media(max-width:640px){
+  .welcome{padding-left:var(--left);align-items:center;background:linear-gradient(135deg,#141631ed,#171b3f87 60%,#151c3499)}
+  .welcome h1{font-size:clamp(4rem,17vw,6.55rem);margin-bottom:.3em}
+  .menu-actions{align-items:stretch}
+  .menu-actions .primary,.menu-actions .secondary{padding-inline:16px}
+  .hud{gap:7px}
+  .hud-controls{gap:6px}
+  .hud-place .mark{width:19px;height:19px}
+  .hud-place strong{font-size:.8rem}
+  .coin-counter{font-size:.74rem}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .welcome h1{font-size:min(16vh,7vw);margin-bottom:.4em}
+  .welcome-content{padding:0}
+  .desktop-hint,.touch-hint{margin-top:1rem}
+  .card h2{margin-bottom:0}
+  .card{gap:8px}
+  .hud{--top:max(8px,env(safe-area-inset-top))}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+}
+
+.music-toggle{padding-inline:15px}
+.audio-credit{font-size:.8rem;line-height:1.4}
+.audio-credit a{color:#b6ffe3}
+.practice-controls{display:flex;gap:6px;margin-inline:auto;align-self:flex-end}
+.practice-controls button{font-size:.84rem;min-width:48px;min-height:48px}
+.world-celebration{padding:11px 10px;border-radius:13px;background:linear-gradient(120deg,#cdffec,#cabaef);color:#292444!important;font-weight:900}
+.finish-card[data-world-clear="true"] .finish-gem{animation:prism-celebrate 950ms ease both}
+@keyframes prism-celebrate{0%{transform:scale(.35) rotate(-30deg);opacity:.4}55%{transform:scale(1.16) rotate(10deg)}100%{transform:scale(1);opacity:1}}
+#game[data-motion="reduced"] .finish-gem{animation:none}
+@media(max-width:540px) and (orientation:landscape){.practice-controls{position:absolute;left:50%;bottom:calc(var(--touch-size) + 10px);transform:translateX(-50%)}}

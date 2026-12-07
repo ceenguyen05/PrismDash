@@ -1,0 +1,620 @@
+{
+  "schema": 1,
+  "id": "09-cloudline",
+  "name": "Cloudline",
+  "world": "Skyward Isles",
+  "theme": "skyward",
+  "musicSeed": 792197,
+  "bpm": 124,
+  "width": 17952,
+  "height": 610,
+  "spawn": {
+    "x": 124,
+    "y": 461
+  },
+  "goal": {
+    "x": 17818,
+    "y": 402,
+    "w": 64,
+    "h": 74
+  },
+  "tiles": [
+    {
+      "x": 0,
+      "y": 476,
+      "w": 1090,
+      "h": 144
+    },
+    {
+      "x": 1192,
+      "y": 476,
+      "w": 440,
+      "h": 144
+    },
+    {
+      "x": 1632,
+      "y": 476,
+      "w": 921,
+      "h": 144
+    },
+    {
+      "x": 2684,
+      "y": 476,
+      "w": 580,
+      "h": 144
+    },
+    {
+      "x": 3264,
+      "y": 476,
+      "w": 870,
+      "h": 144
+    },
+    {
+      "x": 4247,
+      "y": 476,
+      "w": 649,
+      "h": 144
+    },
+    {
+      "x": 4896,
+      "y": 476,
+      "w": 870,
+      "h": 144
+    },
+    {
+      "x": 5879,
+      "y": 476,
+      "w": 649,
+      "h": 144
+    },
+    {
+      "x": 6528,
+      "y": 476,
+      "w": 1632,
+      "h": 144
+    },
+    {
+      "x": 8160,
+      "y": 476,
+      "w": 1140,
+      "h": 144
+    },
+    {
+      "x": 9409,
+      "y": 476,
+      "w": 383,
+      "h": 144
+    },
+    {
+      "x": 8811,
+      "y": 419,
+      "w": 230,
+      "h": 24
+    },
+    {
+      "x": 9792,
+      "y": 476,
+      "w": 1632,
+      "h": 144
+    },
+    {
+      "x": 10433,
+      "y": 412,
+      "w": 198,
+      "h": 24
+    },
+    {
+      "x": 11424,
+      "y": 476,
+      "w": 921,
+      "h": 144
+    },
+    {
+      "x": 12476,
+      "y": 476,
+      "w": 580,
+      "h": 144
+    },
+    {
+      "x": 13056,
+      "y": 476,
+      "w": 710,
+      "h": 144
+    },
+    {
+      "x": 14066,
+      "y": 476,
+      "w": 622,
+      "h": 144
+    },
+    {
+      "id": "lift-8",
+      "x": 13843,
+      "y": 421,
+      "w": 155,
+      "h": 24,
+      "motion": {
+        "range": 11,
+        "period": 290,
+        "phase": 408
+      }
+    },
+    {
+      "x": 14688,
+      "y": 476,
+      "w": 870,
+      "h": 144
+    },
+    {
+      "x": 15671,
+      "y": 476,
+      "w": 649,
+      "h": 144
+    },
+    {
+      "x": 16320,
+      "y": 476,
+      "w": 1140,
+      "h": 144
+    },
+    {
+      "x": 17569,
+      "y": 476,
+      "w": 383,
+      "h": 144
+    },
+    {
+      "x": 16971,
+      "y": 419,
+      "w": 230,
+      "h": 24
+    }
+  ],
+  "objects": [
+    {
+      "type": "spikes",
+      "x": 601,
+      "y": 445,
+      "w": 68,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 2071,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 2898,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 3578,
+      "y": 445,
+      "w": 61,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 4564,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 5210,
+      "y": 445,
+      "w": 61,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 6196,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "saw",
+      "x": 7216,
+      "y": 448,
+      "radius": 20,
+      "period": 334,
+      "phase": 228,
+      "range": 9
+    },
+    {
+      "type": "spikes",
+      "x": 6845,
+      "y": 445,
+      "w": 68,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 7838,
+      "y": 445,
+      "w": 69,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 8500,
+      "y": 445,
+      "w": 54,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 10170,
+      "y": 445,
+      "w": 68,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 10832,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 11863,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 12690,
+      "y": 445,
+      "w": 63,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 13384,
+      "y": 445,
+      "w": 56,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 14364,
+      "y": 445,
+      "w": 51,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 15002,
+      "y": 445,
+      "w": 61,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 15988,
+      "y": 445,
+      "w": 58,
+      "h": 31,
+      "count": 2
+    },
+    {
+      "type": "spikes",
+      "x": 16660,
+      "y": 445,
+      "w": 54,
+      "h": 31,
+      "count": 2
+    }
+  ],
+  "portals": [],
+  "checkpoints": [
+    {
+      "id": "beacon-128",
+      "x": 128,
+      "y": 461
+    },
+    {
+      "id": "beacon-1760",
+      "x": 1760,
+      "y": 461
+    },
+    {
+      "id": "beacon-3392",
+      "x": 3392,
+      "y": 461
+    },
+    {
+      "id": "beacon-5024",
+      "x": 5024,
+      "y": 461
+    },
+    {
+      "id": "beacon-6656",
+      "x": 6656,
+      "y": 461
+    },
+    {
+      "id": "beacon-8288",
+      "x": 8288,
+      "y": 461
+    },
+    {
+      "id": "beacon-9920",
+      "x": 9920,
+      "y": 461
+    },
+    {
+      "id": "beacon-11552",
+      "x": 11552,
+      "y": 461
+    },
+    {
+      "id": "beacon-13184",
+      "x": 13184,
+      "y": 461
+    },
+    {
+      "id": "beacon-14816",
+      "x": 14816,
+      "y": 461
+    },
+    {
+      "id": "beacon-16448",
+      "x": 16448,
+      "y": 461
+    }
+  ],
+  "coins": [
+    {
+      "id": "prism-1",
+      "x": 4746,
+      "y": 450
+    },
+    {
+      "id": "prism-2",
+      "x": 9642,
+      "y": 450
+    },
+    {
+      "id": "prism-3",
+      "x": 14538,
+      "y": 450
+    }
+  ],
+  "signs": [
+    {
+      "x": 224,
+      "label": "Skyward Isles",
+      "desktop": "Look for the island edges and wind streaks",
+      "touch": "Look for the island edges and wind streaks"
+    },
+    {
+      "x": 1802,
+      "label": "Wind current",
+      "desktop": "Airflow carries you forward",
+      "touch": "Airflow carries you forward"
+    },
+    {
+      "x": 7008,
+      "label": "Serrated wheel",
+      "desktop": "Leap high over its teeth",
+      "touch": "Leap high over its teeth"
+    },
+    {
+      "x": 13489,
+      "label": "Drifting bridge",
+      "desktop": "Land on the float and jump from its far side",
+      "touch": "Land on the float and jump from its far side"
+    }
+  ],
+  "zones": [
+    {
+      "x": 1989,
+      "w": 720,
+      "wind": 31,
+      "kind": "wind"
+    },
+    {
+      "x": 11781,
+      "w": 720,
+      "wind": 31,
+      "kind": "wind"
+    }
+  ],
+  "route": {
+    "jumps": [
+      {
+        "x": 541,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 1041,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 2009,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 2504,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 2839,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 3520,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 4085,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 4506,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 5152,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 5717,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 6138,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 6785,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 7135,
+        "type": "jump",
+        "hold": 25
+      },
+      {
+        "x": 7780,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 8440,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 8752,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 9251,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10111,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10374,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 10774,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 11801,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 12296,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 12631,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 13324,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 13715,
+        "type": "jump",
+        "hold": 24
+      },
+      {
+        "x": 13920,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14304,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 14944,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 15509,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 15930,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 16600,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 16912,
+        "type": "jump",
+        "hold": 23
+      },
+      {
+        "x": 17411,
+        "type": "jump",
+        "hold": 23
+      }
+    ]
+  }
+}

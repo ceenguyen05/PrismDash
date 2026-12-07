@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "values": [
+    {
+      "id": "gravity",
+      "label": "Gravity",
+      "value": 1680,
+      "min": 1300,
+      "max": 2200,
+      "step": 10,
+      "type": "number",
+      "group": "Cube motion"
+    },
+    {
+      "id": "jumpSpeed",
+      "label": "Jump lift",
+      "value": 565,
+      "min": 460,
+      "max": 675,
+      "step": 5,
+      "type": "number",
+      "group": "Cube motion"
+    },
+    {
+      "id": "runSpeed",
+      "label": "Run speed",
+      "value": 276,
+      "min": 220,
+      "max": 340,
+      "step": 2,
+      "type": "number",
+      "group": "Cube motion"
+    },
+    {
+      "id": "groundAccel",
+      "label": "Ground acceleration",
+      "value": 2480,
+      "min": 1400,
+      "max": 4000,
+      "step": 20,
+      "type": "number",
+      "group": "Cube motion"
+    },
+    {
+      "id": "groundBrake",
+      "label": "Ground braking",
+      "value": 3360,
+      "min": 1800,
+      "max": 5000,
+      "step": 20,
+      "type": "number",
+      "group": "Cube motion"
+    },
+    {
+      "id": "airAccel",
+      "label": "Air steering",
+      "value": 1340,
+      "min": 750,
+      "max": 2200,
+      "step": 10,
+      "type": "number",
+      "group": "Cube motion"
+    }
+  ]
+}

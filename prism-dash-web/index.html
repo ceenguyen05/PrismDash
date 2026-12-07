@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#121631">
+  <title>Prism Dash</title>
+  <meta name="description" content="A free neon platformer with 20 courses, three forms and customizable prism skins.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prism Dash">
+  <meta property="og:description" content="Run, jump, fly, and flip through five worlds.">
+  <meta property="og:image" content="./assets/cover.png">
+  <meta property="og:image:alt" content="Prism Dash avatars across the five worlds">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="./assets/cover.png">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/atlas.css">
+  <link rel="stylesheet" href="./styles/skins.css">
+  <script defer src="./vendor/phaser.min.js"></script>
+  <script type="module" src="./src/main.js"></script>
+  <script defer src="./src/pwa.js"></script>
+</head>
+<body>
+  <main id="game" data-phase="loading" aria-label="Prism Dash">
+    <div id="surface" tabindex="-1" aria-label="Prism Plains playfield"></div>
+    <audio id="title-theme" src="./assets/audio/title-theme.mp3" preload="none" loop></audio>
+    <header id="hud" class="hud" hidden>
+      <div class="hud-place"><span class="mark" aria-hidden="true"></span><div><strong id="course-name">Prism Trail</strong><span id="attempt">Attempt 1</span></div></div>
+      <div class="hud-progress">
+        <div class="progress-track" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress"><span id="progress-fill"></span></div>
+        <output id="percent">0%</output>
+      </div>
+      <div class="hud-controls"><span class="coin-counter" aria-label="Prism coins"><i aria-hidden="true"></i><span id="coins">0/3</span></span><button class="icon-button" id="pause" type="button" aria-label="Pause"><span class="pause-icon" aria-hidden="true"></span></button></div>
+    </header>
+
+    <div id="touch" class="touch" hidden>
+      <div class="steer">
+        <button type="button" id="touch-left" aria-label="Move left" data-touch="left">←</button>
+        <button type="button" id="touch-right" aria-label="Move right" data-touch="right">→</button>
+      </div>
+      <div id="practice-controls" class="practice-controls" hidden>
+        <button type="button" id="touch-checkpoint" aria-label="Place checkpoint" title="Place checkpoint">◆+</button>
+        <button type="button" id="touch-remove" aria-label="Remove checkpoint" title="Remove checkpoint">◆−</button>
+      </div>
+      <button type="button" id="touch-jump" class="touch-jump" data-touch="jump" aria-label="Jump">↑</button>
+    </div>
+
+    <section id="home" class="overlay welcome">
+      <div class="welcome-content">
+        <div class="world-label"><span class="mark" aria-hidden="true"></span><span id="home-world">Prism Plains</span></div>
+        <h1><span>PRISM</span><span>DASH</span></h1>
+        <div class="menu-actions">
+          <button type="button" class="primary" id="start" disabled>Loading course…</button>
+          <button type="button" class="secondary" id="home-skins" disabled>Skins</button>
+          <button type="button" class="secondary" id="home-settings">Settings</button>
+          <button type="button" class="secondary" id="home-credits">Credits</button>
+          <button type="button" class="tertiary music-toggle" id="music-toggle" aria-pressed="true">Music on</button>
+        </div>
+        <p class="desktop-hint"><kbd>A</kbd> <kbd>D</kbd> Move <span aria-hidden="true">·</span> <kbd>Space</kbd> Jump</p>
+        <p class="touch-hint">Tap ← → to move and ↑ to jump. Hold ↑ to jump higher.</p>
+        <p id="boot-error" role="status" hidden>Prism Dash needs WebGL to run.</p>
+      </div>
+      <p class="version" aria-label="Version 1.0.0">v1.0.0</p>
+    </section>
+
+    <section id="credits" class="overlay modal-overlay" hidden aria-labelledby="credits-title">
+      <div class="card credits-card">
+        <div class="finish-gem" aria-hidden="true"></div>
+        <h2 id="credits-title">Prism Dash</h2>
+        <p>Design, code and art direction: <strong>Casey Nguyen</strong></p>
+        <p>20 courses across five worlds, procedural art, and a soundtrack that builds as you play.</p>
+        <p>Title music: “Back on Track” by DJVI, <a href="./licenses/title-music.html" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a></p>
+        <p>Built with Phaser 4 and Web Audio. Authored and playtested with OpenGame.</p>
+        <p class="credits-fine">v1.0.0 · Copyright © 2026 Casey Nguyen. Code released under the MIT License.</p>
+        <button type="button" class="primary" id="credits-back">Back</button>
+      </div>
+    </section>
+
+    <section id="skin-editor" class="skin-editor" hidden aria-labelledby="skins-title">
+      <header class="skin-header">
+        <button type="button" class="secondary" id="skins-back">← Title</button>
+        <h2 id="skins-title">Skins</h2><output id="skin-balance" class="atlas-total">0 prisms</output>
+      </header>
+      <div class="skin-scroll" id="skin-scroll" tabindex="0" aria-label="Skin options">
+        <div class="skin-columns">
+          <aside class="skin-display">
+            <div id="skin-preview" class="skin-preview" data-trail="sparkle">
+              <div class="preview-orbit" aria-hidden="true"></div>
+              <div class="preview-trail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+              <img id="skin-sprite" alt="Live preview of your prism cube">
+              <span class="preview-plinth" aria-hidden="true"></span>
+            </div>
+          </aside>
+          <div class="skin-options">
+            <section class="skin-card" aria-labelledby="skin-color-heading">
+              <div class="skin-card-head"><h3 id="skin-color-heading">Colors</h3><output id="skin-color-label">#8AFFD8</output></div>
+              <div class="skin-color-tabs" role="group" aria-label="Color to edit">
+                <button type="button" class="secondary" id="skin-primary" data-color-role="primary">Primary</button>
+                <button type="button" class="secondary" id="skin-secondary" data-color-role="secondary">Secondary</button>
+              </div>
+              <div class="skin-swatches" id="skin-swatches" role="group" aria-label="Color swatches"></div>
+              <label class="skin-hue"><span>Custom hue</span><input id="skin-hue" type="range" min="0" max="359" step="1" aria-label="Custom hue"></label>
+            </section>
+            <section class="skin-card" aria-labelledby="skin-face-heading">
+              <h3 id="skin-face-heading">Face</h3><div id="skin-faces" class="skin-choices"></div>
+            </section>
+            <section class="skin-card" aria-labelledby="skin-trail-heading">
+              <h3 id="skin-trail-heading">Trail</h3><div id="skin-trails" class="skin-choices"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="atlas" class="atlas" hidden aria-labelledby="atlas-title">
+      <header class="atlas-header">
+        <button type="button" class="secondary atlas-back" id="map-back">← Title</button>
+        <h2 id="atlas-title">World map</h2>
+        <p id="map-total" class="atlas-total">0 prisms</p>
+      </header>
+      <div class="atlas-scroll" id="atlas-scroll" tabindex="0" aria-label="World regions"></div>
+      <footer class="atlas-summary" id="atlas-summary">
+        <div class="atlas-selection"><h3 id="map-level-title"></h3><p id="map-level-note"></p><p id="map-level-scores"></p></div>
+        <div class="atlas-actions">
+          <label class="practice-switch" for="map-practice"><input type="checkbox" id="map-practice">Practice</label>
+          <button type="button" class="primary" id="map-play">Play course</button>
+        </div>
+      </footer>
+    </section>
+
+    <section id="rotate" class="overlay modal-overlay" hidden aria-labelledby="rotate-title">
+      <div class="card rotate-card">
+        <div class="rotate-icon" aria-hidden="true">↻</div>
+        <h2 id="rotate-title" tabindex="-1">Rotate to play</h2>
+        <p>Prism Dash plays in landscape. Turn your device sideways.</p>
+      </div>
+    </section>
+
+    <section id="pause-menu" class="overlay modal-overlay" hidden aria-labelledby="pause-title">
+      <div class="card">
+        <h2 id="pause-title">Paused</h2>
+        <button type="button" class="primary" id="resume">Resume</button>
+        <button type="button" class="secondary" id="restart">Restart course</button>
+        <button type="button" class="secondary" id="pause-settings">Settings</button>
+        <button type="button" class="tertiary" id="pause-home">World map</button>
+      </div>
+    </section>
+
+    <section id="settings" class="overlay modal-overlay" hidden aria-labelledby="settings-title">
+      <div class="card settings-card">
+        <h2 id="settings-title">Settings</h2>
+        <div class="settings-groups">
+          <fieldset class="settings-group settings-display">
+            <legend>Display</legend>
+            <label>Graphics<select id="quality"><option value="auto">Auto</option><option value="high">High</option><option value="low">Low</option></select></label>
+            <label>Reduce motion<input id="motion" type="checkbox"></label>
+            <button type="button" class="secondary" id="fullscreen" hidden>Fullscreen</button>
+          </fieldset>
+          <fieldset class="settings-group settings-audio">
+            <legend>Audio</legend>
+            <label>Mute audio<input id="mute-all" type="checkbox"></label>
+            <label>Sound effects<input id="sfx-level" type="range" min="0" max="1" step="0.05"></label>
+            <label>Title music<input id="music" type="range" min="0" max="1" step="0.05"></label>
+            <label>Course music<input id="course-music" type="range" min="0" max="1" step="0.05"></label>
+            <p class="audio-credit">“Back on Track” by DJVI. <a href="./licenses/title-music.html" target="_blank" rel="noopener">Music license</a></p>
+          </fieldset>
+          <fieldset class="settings-group settings-touch">
+            <legend>Touch controls</legend>
+            <label>Left-handed controls<input id="hand" type="checkbox"></label>
+            <label>Button opacity<input id="opacity" type="range" min="0.35" max="1" step="0.05"></label>
+            <label>Button size<input id="button-size" type="range" min="48" max="72" step="2"></label>
+          </fieldset>
+        </div>
+        <button type="button" class="primary settings-done" id="settings-back">Back</button>
+      </div>
+    </section>
+
+    <section id="finish" class="overlay modal-overlay" hidden aria-labelledby="finish-title">
+      <div class="card finish-card">
+        <div class="finish-gem" aria-hidden="true"></div>
+        <h2 id="finish-title">Course cleared</h2>
+        <p id="world-celebration" class="world-celebration" hidden>Prism Plains complete</p>
+        <dl class="finish-stats"><div><dt>Time</dt><dd id="finish-time">0:00</dd></div><div><dt>Prisms</dt><dd id="finish-coins">0/3</dd></div><div><dt>Attempts</dt><dd id="finish-attempts">1</dd></div></dl>
+        <button type="button" class="primary" id="next-course" hidden>Next course</button>
+        <button type="button" class="secondary" id="replay">Play again</button>
+        <button type="button" class="secondary" id="finish-home">World map</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
