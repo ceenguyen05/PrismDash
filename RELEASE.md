@@ -16,7 +16,12 @@ Node.js is the only local prerequisite. After one successful online load, the br
 
 - [ ] Update the version in three places: the title screen and credits in `prism-dash-web/index.html`, and `CACHE_VERSION` in `prism-dash-web/sw.js`. Returning players only receive new files after `CACHE_VERSION` changes.
 - [ ] If you add, rename, or remove a file in `prism-dash-web/`, update the `PRECACHE` list in `sw.js`. Installation fails when a listed file is missing.
+- [ ] Run `node scripts/check.mjs` from the repository root. It checks the JSON files, the `PRECACHE` list, the version strings, and every level. CI runs the same checks.
 - [ ] Open the game, run `window.__omGame.runSelfTests()` in the browser console, and confirm every entry has `pass: true`.
+
+## CI
+
+[.github/workflows/ci.yml](.github/workflows/ci.yml) runs on every pull request and every push to `main`. It syntax-checks the JavaScript, then runs `node scripts/check.mjs`. Vercel deploys separately through its GitHub integration.
 
 ## Publish the repository
 
